@@ -10,8 +10,8 @@
 <h1 align="center">Hey, I'm Fabian</h1>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=D4B08A&center=true&vCenter=true&width=680&lines=Frontend+Architect;Composable+Systems;Scalable+frontends.+Composable+by+design.;Next.js+%C2%B7+Structured+Content+%C2%B7+API-first">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=D4B08A&center=true&vCenter=true&width=680&lines=Frontend+Architect;Composable+Systems;Scalable+frontends.+Composable+by+design.;Next.js+%C2%B7+Structured+Content+%C2%B7+API-first" alt="Typing headline" />
+  <a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=D4B08A&center=true&vCenter=true&width=680&lines=Frontend+Architect;Composable+Systems;Scalable+frontends.+Composable+by+design.;AI+in+the+build+loop+%C2%B7+GEO;Next.js+%C2%B7+Structured+Content+%C2%B7+API-first">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=D4B08A&center=true&vCenter=true&width=680&lines=Frontend+Architect;Composable+Systems;Scalable+frontends.+Composable+by+design.;AI+in+the+build+loop+%C2%B7+GEO;Next.js+%C2%B7+Structured+Content+%C2%B7+API-first" alt="Typing headline" />
   </a>
 </p>
 
@@ -24,6 +24,22 @@
   <a href="https://crypt32dll.github.io"><img src="https://img.shields.io/badge/Portfolio-crypt32dll.github.io-1a8f7a?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/fabian-schultz-fademrecht-2223162a0/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/crypt32dll"><img src="https://img.shields.io/badge/GitHub-crypt32dll-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+---
+
+## AI
+
+<p align="center">
+  Coding agents are part of how I ship. Tasks stay scoped, constraints stay typed, and the diff gets a review before it lands.<br />
+  Pages carry <strong>GEO</strong> and JSON-LD, so a person and a generative engine can cite the same content.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/MCP-111111?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/Agent_Skills-1a8f7a?style=flat-square" alt="Agent Skills" />
+  <img src="https://img.shields.io/badge/GEO-0F766E?style=flat-square" alt="GEO" />
 </p>
 
 ---
